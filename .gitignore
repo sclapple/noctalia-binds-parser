@@ -1,0 +1,5 @@
+# No build artifacts for this project, but keep this here for future use
+*.swp
+*.swo
+*~
+.DS_Store

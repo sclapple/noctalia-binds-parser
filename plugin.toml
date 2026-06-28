@@ -1,0 +1,20 @@
+id = "damieon/keybind-parser"
+name = "Keybind Parser"
+version = "420.69"
+min_noctalia = "5.0.0"
+author = "damieon"
+license = "MIT"
+icon = "keyboard"
+description = "Browse active Hyprland keybinds from `hyprctl binds -j`."
+
+[[widget]]
+id    = "bar"
+entry = "widget.luau"
+
+[[launcher_provider]]
+id = "binds"
+entry = "main.luau"
+prefix = "/binds"
+glyph = "keyboard"
+include_in_global_search = true
+debounce_ms = 50
