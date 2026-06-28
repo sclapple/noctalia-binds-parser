@@ -7,9 +7,8 @@ A Noctalia v5 plugin that lets you browse all active Hyprland keybinds from the 
 This plugin was created entirely by an AI agent during a single coding session. I do not make any promises about this running on anyone else's machine. **I made this solely for my use, on my own machines.**
 
 If you choose to use this:
-- It's on you, not me.
+- You might be sigma.
 - This could have memory leaks out the wazoo for all I know.
-- It might eat your homework, set your bar on fire, or make your keybinds file for divorce.
 - There are zero tests, zero QA, zero guarantees.
 
 Consider yourself warned.
@@ -27,7 +26,7 @@ The plugin queries **the running Hyprland compositor** directly via `hyprctl bin
 Key features:
 - Reads live state from Hyprland (not config files)
 - Parses modmask bitfields to display human-readable modifier names
-- Filters out workspace number binds, hjkl movement, and arrow key repeats
+- Filters out workspace number binds, hjkl movement, and arrow key repeats (I feel that these are implied.)
 - Caches results in memory for the session
 - Click any result to copy the key combo to clipboard
 
