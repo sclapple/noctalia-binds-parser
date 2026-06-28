@@ -1,0 +1,14 @@
+# noctalia-bind-parser catalog
+# Auto-discovered by Noctalia when added as a git source.
+# Keep one [[plugin]] row per plugin subdirectory.
+
+[[plugin]]
+id = "damieon/keybind-parser"
+name = "Keybind Parser"
+version = "420.69"
+author = "damieon"
+license = "MIT"
+icon = "keyboard"
+description = "Browse active Hyprland keybinds in the launcher."
+min_noctalia = "5.0.0"
+tags = ["keybinds", "hyprland", "launcher"]
