@@ -1,4 +1,4 @@
-# AGENT.md — noctalia-bind-parser
+# AGENT.md — noctalia-binds-parser
 
 This file is for future AI agents that may be asked to update or maintain this plugin. It describes the architecture, design decisions, and known gotchas.
 

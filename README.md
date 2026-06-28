@@ -1,4 +1,4 @@
-# noctalia-bind-parser
+# noctalia-binds-parser
 
 A Noctalia v5 plugin that lets you browse all active Hyprland keybinds from the launcher.
 
@@ -34,7 +34,7 @@ Key features:
 
 ```bash
 # Clone into Noctalia's built-in plugin directory
-git clone https://github.com/sclapple/noctalia-bind-parser.git \
+git clone https://github.com/sclapple/noctalia-binds-parser.git \
   ~/.local/share/noctalia/plugins/keybind-parser
 
 # Enable the plugin
